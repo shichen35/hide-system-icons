@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "eslint": "^10.15.0",
-    "eslint-plugin-jsdoc": "^65.5.0",
+    "eslint-plugin-jsdoc": "^65.5.7",
     "typescript": "^7.0.2"
   },
   "dependencies": {
