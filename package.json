@@ -20,9 +20,9 @@
     "version": "node scripts/release-changelog.mjs && git add CHANGELOG.md"
   },
   "devDependencies": {
-    "eslint": "^10.16.0",
-    "eslint-plugin-jsdoc": "^65.8.0",
-    "typescript": "^7.0.2"
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.8.7",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@girs/gjs": "^5.6.0",
